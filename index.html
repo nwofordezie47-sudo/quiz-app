@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Football Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="start-screen" class="screen active">
+            <h1 class="title">Ultimate <span class="highlight">Football</span> Quiz</h1>
+            <p class="subtitle">Test your knowledge of the beautiful game!</p>
+            <div class="icon-container">⚽</div>
+            <button id="start-btn" class="btn primary-btn">Kick Off</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <div class="quiz-header">
+                <div class="timer">
+                    <span class="timer-icon">⏱️</span>
+                    <span id="time-left">15</span>s
+                </div>
+                <div class="score-display">
+                    Score: <span id="score">0</span>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <div class="question-container">
+                <h2 id="question-text">Question goes here?</h2>
+            </div>
+            <div id="answer-buttons" class="btn-grid">
+            </div>
+            <div>
+               <a href="" class="quitbtn">Back to menu</a>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <h2 class="result-title">Full Time!</h2>
+            <div class="final-score-container">
+                <p>Your Score</p>
+                <div id="final-score" class="final-score">0</div>
+                <p id="total-questions" class="total-questions">out of 10</p>
+            </div>
+            <p id="result-message" class="result-message">Nice try!</p>
+            <button id="restart-btn" class="btn primary-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
